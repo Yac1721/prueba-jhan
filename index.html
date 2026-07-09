@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Magariño | Restaurante de Cocina Peruana</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Nunito+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="res.css">
+</head>
+<body>
+
+    <audio id="audioFondo" loop>
+    <source src="audio.mp3" type="audio/mpeg">
+</audio>
+
+<button id="botonAudio" aria-label="Activar o silenciar música de fondo" style="position:fixed; bottom:20px; right:20px; z-index:9999; width:48px; height:48px; border-radius:50%; border:none; background:#e30613; color:#fff; font-size:20px; cursor:pointer; box-shadow:0 2px 8px rgba(0,0,0,0.4);">🔇</button>
+
+<!-- PRELOADER -->
+<div id="preloader" role="status" aria-live="polite">
+    <img src="img/logo.jpg" alt="">
+    <span class="preloader-texto">MAGARI<span>Ñ</span>O</span>
+    <div class="preloader-barra"><div class="preloader-avance"></div></div>
+    <span class="oculto-visualmente">Cargando el sitio de Magariño…</span>
+</div>
+<noscript><style>#preloader{display:none!important;} #contenido{display:block!important;}</style></noscript>
+ 
+<div id="contenido">
+ 
+<!-- ENCABEZADO DE NAVEGACION -->
+<header class="encabezado-sitio" id="siteHeader">
+    <div class="fila-marca">
+        <div class="logo">
+            <img src="img/logo.jpg" alt="Logo Restaurante Magariño">
+            <div class="marca">
+                <span class="nombre-marca">MAGARI<span>Ñ</span>O</span>
+                <span class="eslogan">Sabor que te hace volver</span>
+            </div>
+        </div>
+ 
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="menuPrincipal">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+ 
+    <nav class="navbar">
+        <ul class="menu" id="menuPrincipal">
+            <li><a href="#carta">Carta</a></li>
+            <li><a href="#bebida">Bebidas</a></li>
+            <li><a href="#promos">Promociones</a></li>
+            <li><a href="#pedidos">Pedidos</a></li>
+            <li><a href="#reservas">Reserva</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#comentario">Comentario</a></li>
+        </ul>
+    </nav>
+</header>
+ 
+<!-- BIENVENIDA -->
+<section class="hero">
+    <div class="contenido-hero">
+        <p class="subtitulo">Cocina Peruana Auténtica</p>
+        <h1 class="titulo-principal">MAGARI<span>Ñ</span>O</h1>
+        <p class="descripcion">Disfruta lo mejor de nuestra cocina latina en un ambiente único, en el corazón de Llata - Huamalíes.</p>
+        <div class="botones">
+            <a href="#carta" class="btn btn-oscuro">Ver Carta</a>
+            <a href="#reservas" class="btn btn-rojo">Reserva tu Mesa</a>
+        </div>
+    </div>
+</section>
+ 
+<!-- TARJETAS DE SERVICIO -->
+<section class="servicios">
+    <div class="contenedor-servicios">
+ 
+        <a href="#carta" class="card">
+            <span class="card-icono">🍽️</span>
+            <span class="card-titulo">Carta</span>
+            <span class="card-texto">Descubre nuestra variedad de platos.</span>
+            <span class="card-flecha">Ver más →</span>
+        </a>
+ 
+        <a href="#bebida" class="card">
+            <span class="card-icono">🍸</span>
+            <span class="card-titulo">Bebidas</span>
+            <span class="card-texto">Descubre nuestra variedad de bebidas.</span>
+            <span class="card-flecha">Ver más →</span>
+        </a>
+ 
+        <a href="#pedidos" class="card">
+            <span class="card-icono">🥡</span>
+            <span class="card-titulo">Pedidos</span>
+            <span class="card-texto">Pide tu delivery al instante.</span>
+            <span class="card-flecha">Ver más →</span>
+        </a>
+ 
+        <a href="#promos" class="card">
+            <span class="card-icono">🏷️</span>
+            <span class="card-titulo">Promociones</span>
+            <span class="card-texto">Aprovecha nuestras ofertas.</span>
+            <span class="card-flecha">Ver más →</span>
+        </a>
+ 
+        <a href="#reservas" class="card">
+            <span class="card-icono">📅</span>
+            <span class="card-titulo">Reservas</span>
+            <span class="card-texto">Reserva tu mesa online.</span>
+            <span class="card-flecha">Ver más →</span>
+        </a>
+ 
+    </div>
+</section>
+ 
+<!-- LA CARTA -->
+<section id="carta">
+    <div class="titulo-seccion">
+        <p>Nuestra Propuesta</p>
+        <div class="divisor"><span class="rombo"></span></div>
+        <h2>NUESTRA <span>CARTA</span></h2>
+    </div>
+ 
+    <div class="contenedor-carta">
+ 
+        <article class="plato">
+            <div class="plato-imagen">
+                <img src="img/pollo a la brasa .jpg" alt="Pollo a la Brasa">
+            </div>
+            <div class="info-plato">
+                <div class="plato-encabezado">
+                    <h3>Pollo a la Brasa</h3>
+                    <span class="precio">S/14.50</span>
+                </div>
+                <p>Jugoso, tierno y con el sabor de nuestra brasa.</p>
+            </div>
+        </article>
+ 
+        <article class="plato">
+            <div class="plato-imagen">
+                <img src="img/mostrito.jpg" alt="Mostrito">
+            </div>
+            <div class="info-plato">
+                <div class="plato-encabezado">
+                    <h3>Mostrito</h3>
+                    <span class="precio">S/14.00</span>
+                </div>
+                <p>Pollo a la brasa dorado con arroz chaufa y papas fritas.</p>
+            </div>
+        </article>
+ 
+        <article class="plato">
+            <div class="plato-imagen">
+                <img src="img/lomo saltado.jpg" alt="Lomo Saltado">
+            </div>
+            <div class="info-plato">
+                <div class="plato-encabezado">
+                    <h3>Lomo Saltado</h3>
+                    <span class="precio">S/16.00</span>
+                </div>
+                <p>Lomo saltado jugoso con arroz blanco y papas fritas.</p>
+            </div>
+        </article>
+ 
+        <article class="plato">
+            <div class="plato-imagen">
+                <img src="img/pollo2.jpg" alt="Pechuga a lo Pobre">
+            </div>
+            <div class="info-plato">
+                <div class="plato-encabezado">
+                    <h3>Pechuga a lo Pobre</h3>
+                    <span class="precio">S/17.50</span>
+                </div>
+                <p>Pechuga a la plancha con arroz, plátano frito, huevo y papas.</p>
+            </div>
+        </article>
+ 
+    </div>
+</section>
+ 
+<!-- BEBIDAS -->
+<section id="bebida">
+    
+    <div class="titulo-seccion titulo-claro">
+        <p>Nuestras Mejores Bebidas</p>
+        <div class="divisor"><span class="rombo"></span></div>
+        <h2>BEBIDAS <span>TRADICIONALES</span></h2>
+    </div>
+ 
+    <div class="contenedor-bebidas">
+ 
+        <article class="bebida-card">
+            <img src="img/pisco .jpg" alt="Pisco Sour">
+            <div class="info-bebida">
+                <h3>Pisco Sour</h3>
+                <p>El cóctel emblemático del Perú, reconocido como Patrimonio Cultural.</p>
+                <span class="precio-bebida">S/30.00</span>
+            </div>
+        </article>
+ 
+        <article class="bebida-card">
+            <img src="img/sangria.jpg" alt="Sangría">
+            <div class="info-bebida">
+                <h3>Sangría</h3>
+                <p>Bebida refrescante y deliciosa preparada con frutas y vino tradicional.</p>
+                <span class="precio-bebida">S/20.00</span>
+            </div>
+        </article>
+ 
+        <article class="bebida-card">
+            <img src="img/cgicha morado.png" alt="Chicha Morada">
+            <div class="info-bebida">
+                <h3>Chicha Morada</h3>
+                <p>Bebida tradicional peruana preparada con maíz morado y frutas naturales.</p>
+                <span class="precio-bebida">S/20.00</span>
+            </div>
+        </article>
+ 
+        <article class="bebida-card">
+            <img src="img/maraculla.jpg" alt="Maracuyá">
+            <div class="info-bebida">
+                <h3>Maracuyá</h3>
+                <p>Refrescante bebida tropical con sabor dulce y ácido.</p>
+                <span class="precio-bebida">S/20.00</span>
+            </div>
+        </article>
+    </div>
+</section>
+ 
+<!-- PROMOCIONES -->
+<section id="promos">
+    <div class="titulo-seccion">
+        <p>Ahorra y Disfruta con tu Familia</p>
+        <div class="divisor"><span class="rombo"></span></div>
+        <h2>PROMO<span>CIONES</span></h2>
+    </div>
+ 
+    <div class="contenedor-promos">
+ 
+        <article class="promo-card">
+            <span class="etiqueta-oferta">OFERTA</span>
+            <img src="img/pollo a la brasa .jpg" alt="Combo Familiar">
+            <div class="info-promo">
+                <h3>Combo Familiar</h3>
+                <p>1 pollo a la brasa + 2 guarniciones + ensalada + gaseosa 1.5L</p>
+                <span class="precio-promo">S/50.00</span>
+            </div>
+        </article>
+ 
+        <article class="promo-card">
+            <span class="etiqueta-oferta">OFERTA</span>
+            <img src="img/mostrito 2 .jpg" alt="Promo Mostrito">
+            <div class="info-promo">
+                <h3>Promo Mostrito</h3>
+                <p>1/4 pollo a la brasa + papas + arroz oriental + gaseosa</p>
+                <span class="precio-promo">S/25.90</span>
+            </div>
+        </article>
+ 
+        <article class="promo-card">
+            <span class="etiqueta-oferta">OFERTA</span>
+            <img src="img/pollo2.jpg" alt="Cuarto de Pollo a la Brasa">
+            <div class="info-promo">
+                <h3>1/4 Brasa + Gaseosa</h3>
+                <p>1/4 pollo a la brasa + gaseosa personal</p>
+                <span class="precio-promo">S/18.90</span>
+            </div>
+        </article>
+ 
+        <article class="promo-card">
+            <span class="etiqueta-oferta">OFERTA</span>
+            <img src="img/promo.jpg" alt="Promo para Compartir">
+            <div class="info-promo">
+                <h3>Promo para Compartir</h3>
+                <p>1/2 pollo + papas + ensalada + 2 gaseosas personales</p>
+                <span class="precio-promo">S/39.90</span>
+            </div>
+        </article>
+    </div>
+</section>
+ 
+<!-- PEDIDOS DEL RESTAURANTE -->
+<section id="pedidos">
+    <div class="contenedor-pedido">
+ 
+        <div class="imagen-pedido">
+            <img src="img/logo.jpg" alt="Delivery Restaurante Magariño">
+        </div>
+ 
+        <div class="formulario-pedido">
+            <div class="titulo-formulario">
+                <p>Haz tu pedido rápido y fácil</p>
+                <h2>Pedido Online</h2>
+            </div>
+ 
+            <form id="formPedido" method="POST">
+
+                <div class="grupo-input">
+                    <input type="text" name="nombre" autocomplete="off" placeholder="Tu nombre completo" required>
+                </div>
+                <div class="grupo-input">
+                    <input type="tel" name="telefono" autocomplete="off" placeholder="Número de teléfono" required>
+                </div>
+                <div class="grupo-input">
+                    <input type="text" name="direccion" autocomplete="off" placeholder="Dirección de entrega" required>
+                </div>
+ 
+                <div class="fila-input">
+                    <select name="plato" required>
+                        <option value="">Selecciona el plato</option>
+                        <option value="Aeropuerto">Aeropuerto</option>
+                        <option value="Pollo a la Brasa">Pollo a la Brasa</option>
+                        <option value="Lomo Saltado">Lomo Saltado</option>
+                        <option value="Mostrito">Mostrito</option>
+                        <option value="Parrilla">Parrilla</option>
+                        <option value="Pechuga a lo Pobre">Pechuga a lo Pobre</option>
+                        <option value="Pechuga a lo Pobre">OFERTA  Promo Mostrito </option>
+                        <option value="Pechuga a lo Pobre">OFERTA  Combo Familiar</option>
+                        <option value="Pechuga a lo Pobre">OFERTA  1/4 Brasa + Gaseosa</option>
+                        <option value="Pechuga a lo Pobre">OFERTA  Promo para Compartir</option>
+                    </select>
+ 
+                    <select name="bebida" required>
+                        <option value="">Selecciona la bebida</option>
+                        <option value="Chicha Morada">Chicha Morada</option>
+                        <option value="Maracuyá">Maracuyá</option>
+                        <option value="Pisco Sour">Pisco Sour</option>
+                        <option value="Sangría">Sangría</option>
+                    </select>
+                </div>
+ 
+                <div class="grupo-input">
+                    <input type="number" name="cantidad" min="1" autocomplete="off" placeholder="Cantidad" required>
+                </div>
+                <div class="grupo-input">
+                    <textarea name="comentario" autocomplete="off" placeholder="Comentario adicional"></textarea>
+                </div>
+                <button type="submit" name="enviar_pedido">Enviar Pedido</button>
+            </form>
+        </div>
+    </div>
+</section>
+ 
+<!-- RESERVA -->
+<section id="reservas">
+    <div class="capa-oscura"></div>
+ 
+    <div class="contenido-reserva">
+ 
+        <div class="imagen-reserva marco-decorativo">
+            <img src="img/Gemini_Generated_Image_3djqrd3djqrd3djq.png" alt="Ambiente del Restaurante Magariño">
+        </div>
+ 
+        <div class="formulario-reserva">
+            <div class="titulo-reserva">
+                <p>Vive una experiencia única</p>
+                <h2>RESERVA <span>TU MESA</span></h2>
+                <div class="linea-decorativa"></div>
+            </div>
+ 
+            <form id="formReserva" method="POST">
+
+
+                <div class="grupo-input">
+                    <input type="text" name="nombre" autocomplete="off" placeholder="Tu nombre completo" required>
+                    <i class="fa-solid fa-user"></i>
+                </div>
+ 
+                <div class="grupo-input">
+                    <input type="date" name="fecha" autocomplete="off" required>
+                    <i class="fa-solid fa-calendar"></i>
+                </div>
+ 
+                <div class="grupo-input">
+                    <input type="tel" name="telefono" autocomplete="off" placeholder="Número de teléfono" required>
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+ 
+                <div class="grupo-input">
+                    <select name="hora" required>
+                        <option value="">Selecciona la hora</option>
+                        <option value="1:00pm">1:00 PM</option>
+                        <option value="2:00pm">2:00 PM</option>
+                        <option value="3:00pm">3:00 PM</option>
+                        <option value="4:00pm">4:00 PM</option>
+                        <option value="5:00pm">5:00 PM</option>
+                        <option value="6:00pm">6:00 PM</option>
+                        <option value="7:00pm">7:00 PM</option>
+                        <option value="8:00pm">8:00 PM</option>
+                    </select>
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+ 
+                <div class="grupo-input">
+                    <input type="number" name="persona" min="1" autocomplete="off" placeholder="Cantidad de personas" required>
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <button type="submit" name="reservacion_mesa">Reservar Ahora</button>
+            </form>
+        </div>
+    </div>
+</section>
+ 
+<!-- COMENTARIOS -->
+<section id="comentario">
+    <div class="contenido-comentario">
+        <div class="titulo-seccion">
+            <p>Tu opinión es importante</p>
+            <div class="divisor"><span class="rombo"></span></div>
+            <h2>COMPARTE <span>TU EXPERIENCIA</span></h2>
+        </div>
+ 
+        <div class="caja-comentario">
+            <form id="formComentario" method="POST">
+
+                <div class="grupo-input">
+                    <input type="text" name="nombre" autocomplete="off" placeholder="Tu nombre completo" required>
+                    <i class="fa-solid fa-user"></i>
+                </div>
+ 
+                <div class="grupo-input">
+                    <textarea name="comentario" autocomplete="off" placeholder="Escribe tu experiencia..." required></textarea>
+                    <i class="fa-solid fa-comment"></i>
+                </div>
+ 
+                <div class="grupo-input">
+                    <select name="calificacion" required>
+                        <option value="">Selecciona la calificación</option>
+                        <option value="5">★★★★★ Excelente</option>
+                        <option value="4">★★★★☆ Muy Bueno</option>
+                        <option value="3">★★★☆☆ Regular</option>
+                        <option value="2">★★☆☆☆ Más o Menos</option>
+                        <option value="1">★☆☆☆☆ Bajo</option>
+                    </select>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <button type="submit" name="enviar_comentario">Enviar Comentario</button>
+            </form>
+        </div>
+    </div>
+</section>
+ 
+<!-- CONTACTO -->
+<section id="contacto">
+    <div class="contenido-contacto">
+ 
+        <div class="info-contacto">
+            <p class="subtitulo-contacto">Estamos para atenderte</p>
+            <h2>CONTÁC<span>TANOS</span></h2>
+            <div class="linea-decorativa-decorativa-contacto"></div>
+            <p class="texto-contacto">Disfruta de la mejor experiencia gastronómica junto a Restaurante Magariño. Contáctanos para reservas, pedidos y consultas.</p>
+ 
+            <div class="datos-contacto">
+                <div class="item-contacto">
+                    <div class="icono-contacto">📞</div>
+                    <div>
+                        <h3>Teléfono</h3>
+                        <span>912 392 809</span>
+                    </div>
+                </div>
+ 
+                <div class="item-contacto">
+                    <div class="icono-contacto">📍</div>
+                    <div>
+                        <h3>Ubicación</h3>
+                        <span>Jr. Leoncio Prado, Llata - Huamalíes</span>
+                    </div>
+                </div>
+ 
+                <div class="item-contacto">
+                    <div class="icono-contacto">🕒</div>
+                    <div>
+                        <h3>Horario</h3>
+                        <span>Lunes - Domingo · 10:00 AM - 11:00 PM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+        <div class="mapa-contacto">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3596.3955074279747!2d-76.8196483254053!3d-9.55052309053315!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91a88d000f0b92e1%3A0x2afafcb9cd87d3eb!2zTUFHQVJJw5FP!5e1!3m2!1ses!2spe!4v1779327625780!5m2!1ses!2spe"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Ubicación de Restaurante Magariño en el mapa">
+            </iframe>
+        </div>
+ 
+    </div>
+</section>
+ 
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-contenido">
+        <div class="footer-logo">
+            <h2>MAGARI<span>Ñ</span>O</h2>
+            <p>Solo en Llata encontrarás el auténtico sabor de Magariño, preparado con pasión, tradición y los mejores ingredientes.</p>
+        </div>
+ 
+        <div class="footer-links">
+            <h3>Enlaces</h3>
+            <a href="#carta">Carta</a>
+            <a href="#bebida">Bebidas</a>
+            <a href="#promos">Promociones</a>
+            <a href="#pedidos">Pedidos</a>
+            <a href="#reservas">Reservas</a>
+        </div>
+ 
+        <div class="footer-contacto">
+            <h3>Contacto</h3>
+            <p>📞 912 392 809</p>
+            <p>📍 Jr. Leoncio Prado, Llata - Huamalíes</p>
+            <p>🕒 Lunes - Domingo</p>
+        </div>
+ 
+        <div class="footer-redes">
+            <h3>Síguenos</h3>
+            <div class="iconos-redes">
+              <a href="https://www.facebook.com/mejorzason" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+              <a href="https://www.tiktok.com/@magarinosedelima" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+    </div>
+ 
+    <div class="footer-linea-decorativa"></div>
+    <div class="footer-copy">© 2026 Magariño. Todos los derechos reservados.</div>
+</footer>
+ 
+</div><!-- /#contenido -->
+<!--LA ENTRADA DE MAGARIÑO-->
+<script src="Entrada.js"></script>
+
+<!--LA BASE DE DATO EN EL RESTAURANTE MAGARIÑO PEDIDOS, RESERBACION DE MESA , COMENTARIO-->
+<script src="restaurante.js"></script>
+
+<script>
+(function () {
+    const audio = document.getElementById('audioFondo');
+    const boton = document.getElementById('botonAudio');
+    let sonando = false;
+
+    audio.play().then(() => {
+        sonando = true;
+        boton.textContent = '🔊';
+    }).catch(() => {
+        sonando = false;
+        boton.textContent = '🔇';
+    });
+
+    boton.addEventListener('click', () => {
+        if (sonando) {
+            audio.pause();
+            boton.textContent = '🔇';
+        } else {
+            audio.play();
+            boton.textContent = '🔊';
+        }
+        sonando = !sonando;
+    });
+})();
+</script>
+
+ 
+</body>
+</html>>>
